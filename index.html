@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bintang Pena Publishing</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --gold:#C6A75E;
+  --brown:#8B5E3C;
+  --dark:#4B3621;
+  --cream:#F7F1E5;
+}
+
+body{
+  margin:0;
+  font-family:'Lato', sans-serif;
+  background:var(--cream);
+  color:var(--dark);
+  line-height:1.8;
+}
+
+header{
+  padding:20px 10%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:linear-gradient(to right,var(--brown),var(--dark));
+  color:white;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#fff;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:var(--gold);
+}
+
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:100px 10%;
+}
+
+.hero-text{
+  width:55%;
+}
+
+.hero-text h1{
+  font-family:'Playfair Display', serif;
+  font-size:42px;
+  color:var(--brown);
+}
+
+.hero-text p{
+  font-size:18px;
+  margin-top:20px;
+}
+
+.hero-img{
+  width:40%;
+  animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%{transform:translateY(0px);}
+  50%{transform:translateY(-20px);}
+  100%{transform:translateY(0px);}
+}
+
+.parallax{
+  background-image:url('https://images.unsplash.com/photo-1512820790803-83ca734da794');
+  height:400px;
+  background-attachment:fixed;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:cover;
+}
+
+.section{
+  padding:80px 10%;
+  text-align:justify;
+}
+
+.lang-switch{
+  cursor:pointer;
+  font-size:14px;
+  background:var(--gold);
+  padding:6px 12px;
+  border-radius:20px;
+  color:white;
+}
+
+footer{
+  background:var(--dark);
+  color:white;
+  padding:30px;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Bintang Pena Publishing</h2>
+  <div>
+    <span class="lang-switch" onclick="toggleLang()">EN / ID</span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Selamat Datang di Bintang Pena Publishing</h1>
+    <p>
+    Kami percaya bahwa setiap kata memiliki kekuatan untuk membangkitkan imajinasi, memicu perubahan, dan menyalakan api kreativitas dalam diri setiap pembaca...
+    </p>
+  </div>
+
+  <!-- Gambar Bergerak -->
+  <div class="hero-img">
+    <img src="https://example.com/animasi-buku-terbang.gif" width="100%">
+  </div>
+</section>
+
+<div class="parallax"></div>
+
+<section class="section">
+  <h2>Pengalaman Menjelajah & Fitur Interaktif</h2>
+  <p>
+  Website ini menghadirkan slider otomatis, galeri 3D, preview interaktif dengan efek page-flip, notifikasi rilis terbaru, serta pengalaman membaca digital yang imersif...
+  </p>
+</section>
+
+<footer>
+  © 2026 Bintang Pena Publishing | All Rights Reserved
+</footer>
+
+<script>
+function toggleLang(){
+  alert("Multilingual toggle demo – Full implementation in production version.");
+}
+</script>
+
+</body>
+</html>
